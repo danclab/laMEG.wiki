@@ -5,8 +5,10 @@ You may have to recompile SPM if there are any changes to it, or any file in `la
 2. Make sure there are no `startup.m` files in your path or in `~/matlab`
 
 3. Compile using Matlab R2019a. Run:
-`spm('defaults','eeg');`
-`spm_make_standalone('/home/bonaiuto/laMEG/spm');`
+```
+spm('defaults','eeg');
+spm_make_standalone('/home/bonaiuto/laMEG/spm');
+```
 
 4. In `/home/bonaiuto/laMEG/spm/spm_standalone` run
 `bysp s spm_standalone.ctf 16`
