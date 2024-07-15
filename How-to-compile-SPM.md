@@ -11,6 +11,8 @@ spm_make_standalone('/home/bonaiuto/laMEG/spm');
 ```
 
 4. In `/home/bonaiuto/laMEG/spm/spm_standalone` run
-`bysp s spm_standalone.ctf 16`
+```
+bysp s spm_standalone.ctf 16
+```
 
 5. Delete `spm_standalone.ctf`
