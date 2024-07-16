@@ -6,7 +6,7 @@ You may have to recompile SPM if there are any changes to it, or any file in `la
 
 3. Compile using Matlab R2019a. Run:
 ```
-spm('defaults','eeg');
+spm eeg;
 spm_make_standalone('/home/bonaiuto/laMEG/spm');
 ```
 
