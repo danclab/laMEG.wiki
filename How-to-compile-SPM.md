@@ -16,3 +16,5 @@ bysp s spm_standalone.ctf 16
 ```
 
 5. Delete `spm_standalone.ctf`
+
+6. For some reason, the matlab compiler puts R2019a as the version for spm. Change `spm/setup.py` so that the version is 9.6
