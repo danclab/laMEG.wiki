@@ -1,1 +1,1 @@
-You may have to recompile SPM if there are any changes to it, or any file in [DANC_spm_python](https://github.com/danclab/DANC_spm_python). Instructions can be found in the [DANC_spm_python wiki](https://github.com/danclab/DANC_spm_python/wiki).
+You may have to recompile SPM standalone if there are any changes to it, or any file in [DANC_spm_python](https://github.com/danclab/DANC_spm_python). Instructions can be found in the [DANC_spm_python wiki](https://github.com/danclab/DANC_spm_python/wiki).
