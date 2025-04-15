@@ -16,7 +16,7 @@ For accurate head-cast design, a short, motion-robust scan is needed to capture 
   * Fast Water Excitation or Fat Saturation recommended
   * Head straight (neutral neck position)
 
-See Headcast construction for details.
+See [[Headcast Construction]] for details.
 
 ***
 
