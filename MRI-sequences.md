@@ -1,7 +1,7 @@
 # MRI sequences
 
 This page outlines the MRI protocols required for laminar MEG studies. MRIs are used for two key purposes:
-1. Head-cast construction: to extract an accurate scalp surface and minimize co-registration error.
+1. [[Headcast Construction]]: to extract an accurate scalp surface and minimize co-registration error.
 2. Forward modelling: to define dipole location and orientation constraints for source reconstruction via accurate cortical surface extraction.
 
 ***
