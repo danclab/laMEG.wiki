@@ -8,7 +8,7 @@ This page outlines the MRI protocols required for laminar MEG studies. MRIs are 
 
 ## Overview of Required Sequences
 ### 1. Scalp Surface for Head-cast Construction
-For accurate head-cast design, a short, motion-robust scan is needed to capture the scalp without skin distortion. We recommend:
+For accurate head-cast design, a short, motion-robust scan is needed to capture the scalp without skin distortion (Meyer et al., 2017). We recommend:
 
 * **1.0 mm isotropic T1-weighted MPRAGE**
   * Acquisition time: ~3–4 minutes
@@ -57,6 +57,10 @@ You can also consider MEMPRAGE or MP2RAGE for improved T1 contrast, but scan tim
 
 ## Resolution Comparison
 Below is a comparison of surfaces extracted from 1.0 mm vs 0.8 mm data. Note the improved smoothness and cortical ribbon separation in the 0.8 mm surfaces.
+### 1mm
+![surfs_1 0mm](https://github.com/user-attachments/assets/0f9781dd-fde1-4803-83a5-583a75d0d212)
+### 0.8mm:
+![surfs_0 8mm](https://github.com/user-attachments/assets/7d1251b4-6d52-4b81-8f4a-32d9e3bc414f)
 
 ***
 
