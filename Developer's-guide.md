@@ -13,3 +13,5 @@ pylint --rcfile=./.pylintrc $(git ls-files '*.py')
 ```
 python -m pytest
 ```
+
+If you have to go deeper (into SPM), head over to the [DANC_spm_python](https://github.com/danclab/DANC_spm_python/wiki) repository wiki to learn how to recompile SPM after you've made your changes.
