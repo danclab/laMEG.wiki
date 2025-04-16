@@ -33,7 +33,7 @@ We now recommend **attaching HPI coils directly to the subject's head** and digi
 3. Align this scan to the MRI-derived scalp surface.
 4. Extract fiducial coordinates in MRI space and use them for source reconstruction.
 
-See the Fiducial Alignment Guide for full instructions.
+See the [[Obtaining Fiducial Coordinates]] for full instructions.
 
 ***
 
@@ -67,7 +67,7 @@ It may also be possible to use generic headcasts in conjunction with movement co
 * Acquire a **1.0 mm isotropic T1 MRI** for headcast design (or use scalp surfaces derived from multi-Echo FLASH scans; see [[MRI sequences]])
 * Perform a **3D scan of the subject’s face** with fiducials taped in place
 * Use alignment scripts to **coregister the 3D scan to the MRI**
-* Convert fiducial coordinates from 3D scan space to MRI space and use these for all MEG analyses
+* Convert fiducial coordinates from 3D scan space to MRI space and use these for all MEG analyses (see [[Obtaining Fiducial Coordinates]])
 * Consider pilot testing with repeated "sessions" involving exiting and re-rentering the scanner to verify within- and between-session stability
 
 ***
