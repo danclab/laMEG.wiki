@@ -73,7 +73,7 @@ It may also be possible to use generic headcasts in conjunction with movement co
 ***
 
 ## Notes
-Foam headcasts may be hot or cause pressure points; lattice alternatives improve comfort​, but can cause a waffle-like pattern on the forehead (this is temporary)! Most head-casts need to be adjusted. It is important to have the subject's try on the headcast before installation in the scanner. See a video of the the [procedure](https://www.youtube.com/watch?v=tVozndvAgyw).
+Foam headcasts may be hot or cause pressure points; lattice alternatives improve comfort​, but can cause a waffle-like pattern on the forehead (this is temporary)! Most head-casts need to be adjusted, especially when the subject has thick hair as this is not picked up by the MRI. It may be possible to thread some of their hair through the holes in the lattice design, or it may be better to design the headcast from a 3D scan of the subject's entire head rather than an MRI. In any case, it is important to have the subject's try on the headcast before installation in the scanner to ensure that it is comfortable. See a video of the the [procedure](https://www.youtube.com/watch?v=tVozndvAgyw).
 
 Do not use headcasts in the supine position unless you have mechanism in place to ensure that the chair cannot move relative to the dewar in order not to risk spinal injury.
 
