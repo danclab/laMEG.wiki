@@ -45,8 +45,8 @@ Several types of headcasts are available:
 Constructed using a 3D-printed positive of the head and poured polyurethane foam​. These are labor-intensive and messy if you make them yourself. If you are a glutton for punishment, check out the [Donder's guide to head-cast design and construction](https://github.com/Donders-Institute/meg_headcast). These types of head-casts can also be purchased from [Chalk studios](https://www.chalkstudios.co.uk/3d-printed-helmets-for-meg)
 Cost: ~900 EUR from Chalk, nearly free if you make them yourself.
 
-![20230418_100224](https://github.com/user-attachments/assets/ffdf2846-8302-4fa2-9010-6538ec010b45)
-
+![20230131_104040(0)](https://github.com/user-attachments/assets/e91cfb68-580f-4c5a-834b-2a2155ce211b)
+![20230417_144319](https://github.com/user-attachments/assets/de3c5e10-286d-48a7-bcea-7e8dcf0aa511)
 
 **2. 3D-Printed Lattice Headcasts**
 
