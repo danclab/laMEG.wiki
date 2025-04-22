@@ -50,7 +50,7 @@ Cost: ~900 EUR from Chalk, nearly free if you make them yourself.
 
 **2. 3D-Printed Lattice Headcasts**
 
-Printed directly from a solid 3D design using TPU-based lattice designs​. These headcasts are more breathable and comfortable. We start with a solid 3d design following procedures similar to those in the [Donder's guide to head-cast design and construction](https://github.com/Donders-Institute/meg_headcast), and use [Sculpteo's](https://info.sculpteo.com/hubfs/Case%20studies/EN%20-%20Customer%20Story%20-%20Adaptable%20helmet%20for%20neuroscience.pdf) services to convert this to a lattice design and print it using Thermoplastic Polyurethane (TPU) powder.
+Printed directly from a solid 3D design using TPU-based lattice designs​. These headcasts are more breathable and comfortable. We start with a solid 3d design following procedures similar to those in the [Donders guide to head-cast design and construction](https://github.com/Donders-Institute/meg_headcast), and use [Sculpteo's](https://info.sculpteo.com/hubfs/Case%20studies/EN%20-%20Customer%20Story%20-%20Adaptable%20helmet%20for%20neuroscience.pdf) services to convert this to a lattice design and print it using Thermoplastic Polyurethane (TPU) powder.
 Cost: ~1000 EUR from Sculpteo
 
 ![20230331_144521](https://github.com/user-attachments/assets/d27fed8b-a858-4433-b401-fff606f39cc0)
