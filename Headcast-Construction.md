@@ -1,5 +1,5 @@
 # Headcast Construction
-Individualized headcasts substantially reduce head motion and coregistration error in MEG, enabling sub-millimeter within-session stability and high between-session reproducibility​ (Meyer et al., 2017). This page describes current best practices for designing and using headcasts in laminar MEG studies.
+Individualized headcasts substantially reduce head motion and coregistration error in MEG, enabling sub-millimeter within-session stability and high between-session reproducibility​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneumeth.2016.11.009​)). This page describes current best practices for designing and using headcasts in laminar MEG studies.
 
 
 ![20230208_151804_cropped](https://github.com/user-attachments/assets/c3661b13-d3a3-45dd-a1b8-c815b15fa905)
@@ -14,7 +14,7 @@ Headcasts serve two critical roles:
 ***
 
 ## Historical Approach
-In early implementations​ (Meyer et al., 2017):
+In early implementations​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneumeth.2016.11.009​)):
 * A **T1-weighted MRI** was acquired with no padding or headphones to avoid scalp distortion.
 * The scalp surface was extracted from the MRI using SPM12.
 * Fiducial coil positions were **digitally modeled and incorporated into the headcast design**.
@@ -22,7 +22,7 @@ In early implementations​ (Meyer et al., 2017):
 
 ![summary_ cropped](https://github.com/user-attachments/assets/82c184d9-0de3-4856-abb1-e439bd7718aa)
 
-This approach achieved <2 mm between-session repositioning error and <0.75 mm within-session motion​ (Meyer et al., 2017). However, it assumes the head and coils never shift relative to the cast.
+This approach achieved <2 mm between-session repositioning error and <0.75 mm within-session motion​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneumeth.2016.11.009​)). However, it assumes the head and coils never shift relative to the cast.
 
 ***
 
@@ -59,7 +59,7 @@ Cost: ~1000 EUR from Sculpteo
 
 **3. Generic Headcasts + Motion Compensation**
 
-It may also be possible to use generic headcasts in conjunction with movement compensation using MaxFilter or other motion regression techniques (Stolk et al., 2013; Messaritaki et al., 2017), however laminar analysis of such data has never been tested.
+It may also be possible to use generic headcasts in conjunction with movement compensation using MaxFilter or other motion regression techniques ([Stolk et al., 2013](https://doi.org/10.1016/j.neuroimage.2012.11.047); [Messaritaki et al., 2017](https://doi.org/10.1016/j.neuroimage.2017.07.038)), however laminar analysis of such data has never been tested.
 
 ***
 
