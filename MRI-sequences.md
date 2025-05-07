@@ -104,4 +104,4 @@ Deininger-Czermak et al., *Journal of Neuroradiology* (2022): Evaluation of ultr
 
 ***
 
-*With thanks to Franck Lamberton (CERMEP Lyon) for feedback and technical insight.*
+*With thanks to [Franck Lamberton](mailto:franck.lamberton@cermep.fr) (CERMEP Lyon) for feedback and technical insight.*
