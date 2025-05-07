@@ -22,7 +22,7 @@ In early implementations​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneu
 
 ![summary_ cropped](https://github.com/user-attachments/assets/82c184d9-0de3-4856-abb1-e439bd7718aa)
 
-This approach achieved <2 mm between-session repositioning error and <0.75 mm within-session motion​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneumeth.2016.11.009​)). However, it assumes the head and coils never shift relative to the cast.
+This approach achieved <2 mm between-session repositioning error and <0.75 mm within-session motion​ ([Meyer et al., 2017](https://doi.org/10.1016/j.jneumeth.2016.11.009​)). However, it assumes the head never shifts relative to the cast.
 
 ***
 
