@@ -87,3 +87,7 @@ Meyer et al., J Neurosci Methods (2017): Flexible head-casts for high spatial pr
 Stolk et al., NeuroImage (2013): Online and offline tools for head movement compensation in MEG https://doi.org/10.1016/j.neuroimage.2012.11.047
 
 Sculpteo Case Study (2023), [Adaptable helmet for neuroscience.](https://info.sculpteo.com/hubfs/Case%20studies/EN%20-%20Customer%20Story%20-%20Adaptable%20helmet%20for%20neuroscience.pdf)
+
+***
+
+*With thanks to [Denis Schwartz](mailto:denis.schwartz@inserm.fr) and [Sebastien Daligault](mailto:sebastien.daligault@inserm.fr) (CERMEP Lyon) for developing the current workflow.*
