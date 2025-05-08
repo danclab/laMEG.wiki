@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/debba4aa-900f-4053-be52-0e033a6bea83" alt="laMEG logo" width="250"/>
+
 Welcome to the **laMEG wiki**!
 
 Before committing any changes to the laMEG code, check out the [[laMEG Developer's Guide]].
