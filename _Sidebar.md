@@ -1,6 +1,6 @@
 * [[Home]]
 * [[laMEG Developer's Guide]]
-* Data Collection for Laminar MEG
+* Laminar MEG Data Acqusition Guidelines
   * [[MRI Sequences]]
   * [[Headcast Construction]]
   * [[Obtaining Fiducial Coordinates]]
