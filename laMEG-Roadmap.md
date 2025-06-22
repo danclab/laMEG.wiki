@@ -27,7 +27,7 @@ The laMEG roadmap outlines near-term engineering goals, mid-term features for an
 
 ### Improve visualization and documentation
 - Create standardized multilayer CSD plots across conditions and subjects
-- Publish end-to-end Jupyter workflows for empirical and simulated data
+- Publish end-to-end Jupyter workflows for empirical and simulated data, including both MEGIN and CTF data
 
 ---
 
@@ -44,6 +44,7 @@ The laMEG roadmap outlines near-term engineering goals, mid-term features for an
 
 ### Broaden anatomical and modeling interoperability
 - Support laminar dipoles from NetPyNE or The Virtual Brain
+- Support simulation and inversion with OPM data
 - Add ability to simulate synthetic MEG from any multilayer dipole configuration
 - Integrate MNE-Python object model (e.g., `Evoked`, `SourceEstimate`) into the laMEG pipeline
 
