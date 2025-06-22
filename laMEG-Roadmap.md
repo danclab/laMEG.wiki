@@ -19,6 +19,7 @@ The laMEG roadmap outlines near-term engineering goals, mid-term features for an
 - Shift dependency from custom compiled SPM to `spm-python`
 - Update unit tests and expand continuous integration to more Python versions and operating systems
 - Add support for BEM and FEM forward models (e.g., OpenMEEG, MNE, Brainstorm)
+- Document and clean up test data
 
 ### Integrate HNN laminar dipoles
 - Convert HNN dipoles into multilayer laMEG input using BigBrain-aligned depth markers
