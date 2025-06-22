@@ -2,7 +2,7 @@
 
 Welcome to the **laMEG wiki**!
 
-Before committing any changes to the laMEG code, check out the [[laMEG Developer's Guide]].
+Before committing any changes to the laMEG code, check out the [[laMEG Developer's Guide]] and the [[laMEG Roadmap]].
 
 **Laminar MEG Data Acqusition Guidelines**:
 * For details on structural imaging requirements, see the [[MRI Sequences]] page. This page outlines which MRI scans to use for headcast construction, cortical surface extraction, and BEM creation.
